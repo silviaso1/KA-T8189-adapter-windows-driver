@@ -1,10 +1,12 @@
-## KA-T8189 USB Wi-Fi & Bluetooth Adapter Driver 
+## KA-T8189 USB Wi-Fi & Bluetooth Adapter Driver
 
 🇺🇸 English | 🇧🇷 Português
 
 ## 🇺🇸 English
 
 This repository provides drivers for the KAPBOM KA-T8189 USB Wi-Fi and Bluetooth adapter.
+
+The included drivers are intended for KA-T8189 adapters based on the AIC chipset.
 
 It was created to help users who received the adapter with drivers distributed only on a DVD or who were unable to find the correct files online.
 
@@ -18,10 +20,9 @@ It was created to help users who received the adapter with drivers distributed o
 
 If you have any questions, please refer to the manual available in the **"user guide"** folder.
 
-
 ## Notice
 
-Some KA-T8189 adapters may use different chipsets. If the driver provided in this repository does not work, your adapter may require a different driver version.
+Some KA-T8189 adapters may use different chipsets. This repository contains drivers for AIC-based versions of the adapter.
 
 ## Disclaimer
 
@@ -32,6 +33,8 @@ The files included in this repository remain the property of their respective ow
 ## 🇧🇷 Português
 
 Este repositório disponibiliza os drivers para o adaptador USB Wi-Fi e Bluetooth KA-T8189 da KAPBOM.
+
+Os drivers incluídos destinam-se a adaptadores KA-T8189 baseados no chipset AIC.
 
 Ele foi criado para ajudar usuários que receberam o adaptador com os drivers apenas em DVD ou que não conseguiram encontrar os arquivos corretos na internet.
 
@@ -47,7 +50,7 @@ Em caso de dúvidas, consulte o manual disponível na pasta **"user guide"**.
 
 ## Aviso
 
-Algumas versões do KA-T8189 podem utilizar chipsets diferentes. Caso o driver deste repositório não funcione, seu adaptador pode exigir outra versão de driver.
+Algumas versões do KA-T8189 podem utilizar chipsets diferentes. Este repositório contém drivers para versões do adaptador baseadas em chipset AIC.
 
 ## Isenção de Responsabilidade
 
